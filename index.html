@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Line &amp; Layers Studio – Art Gallery & Live Sketch</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#top" aria-label="Line & Layers Studio, home"><img src="images/logo.png" alt="Line & Layers Studio"></a>
+      <nav>
+        <a href="#gallery">Gallery</a>
+        <a href="#live">Live Sketch</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner: full-screen image, page scrolls to the gallery by itself -->
+  <div class="banner" id="top">
+    <img src="images/banner.png" alt="Line &amp; Layers Studio by Rohan Bharati">
+    <a class="scroll-hint" href="#gallery" aria-label="Scroll to gallery"></a>
+  </div>
+
+  <!-- Art gallery: click an item to open it in a popup -->
+  <section class="gallery-section" id="gallery">
+    <div class="wrap">
+      <h2 class="reveal">Art gallery</h2>
+      <p class="sub reveal">Click any painting to view it larger.</p>
+      <div class="gallery" id="galleryGrid">
+       <button class="item reveal" hidden data-popup="image" data-title="Aniruddh &amp; Krishi" data-full="images/gallery/painting-14.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-14-thumb.jpg" alt="Aniruddh and Krishi wedding painting by the sea" loading="lazy" decoding="async"></span>
+          <span class="cap">Aniruddh &amp; Krishi<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-15.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-15-thumb.jpg" alt="Live wedding painting of a couple under a green floral mandap" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Parth &amp; Dhara" data-full="images/gallery/painting-16.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-16-thumb.jpg" alt="Parth and Dhara wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Parth &amp; Dhara<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Sayali &amp; Shikhit" data-full="images/gallery/painting-1.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-1-thumb.jpg" alt="Sayali and Shikhit wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Sayali &amp; Shikhit<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-2.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-2-thumb.jpg" alt="Live wedding painting of a couple under a flower mandap" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-3.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-3-thumb.jpg" alt="Live wedding painting of a couple among banana plants" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Sumit &amp; Mitali" data-full="images/gallery/painting-4.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-4-thumb.jpg" alt="Sumit and Mitali wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Sumit &amp; Mitali<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-5.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-5-thumb.jpg" alt="Live wedding painting of a couple in a traditional hall" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-6.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-6-thumb.jpg" alt="Live wedding painting of a couple in front of a white palace stage" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-7.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-7-thumb.jpg" alt="Live wedding painting of a couple raising hands under a floral arch" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-8.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-8-thumb.jpg" alt="Live wedding painting of a couple between pink floral arches" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Live wedding painting" data-full="images/gallery/painting-9.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-9-thumb.jpg" alt="Live wedding painting of a couple at the saptapadi fire" loading="lazy" decoding="async"></span>
+          <span class="cap">Live wedding painting<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Divya &amp; Akanksha" data-full="images/gallery/painting-10.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-10-thumb.jpg" alt="Divya and Akanksha wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Divya &amp; Akanksha<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Sumit &amp; Mitali" data-full="images/gallery/painting-11.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-11-thumb.jpg" alt="Sumit and Mitali painting with paint palettes on the grass" loading="lazy" decoding="async"></span>
+          <span class="cap">Sumit &amp; Mitali<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Vinayak &amp; Nikita" data-full="images/gallery/painting-12.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-12-thumb.jpg" alt="Vinayak and Nikita wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Vinayak &amp; Nikita<span>Canvas painting</span></span>
+        </button>
+        <button class="item reveal" hidden data-popup="image" data-title="Anuja &amp; Rohit" data-full="images/gallery/painting-13.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-13-thumb.jpg" alt="Anuja and Rohit wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Anuja &amp; Rohit<span>Canvas painting</span></span>
+        </button>       
+        <button class="item reveal" hidden data-popup="image" data-title="Sumit &amp; Mitali" data-full="images/gallery/painting-17.jpg">
+          <span class="art-box"><img class="art" src="images/gallery/painting-17-thumb.jpg" alt="Sumit and Mitali wedding painting" loading="lazy" decoding="async"></span>
+          <span class="cap">Sumit &amp; Mitali<span>Canvas painting</span></span>
+        </button>
+      </div>
+      <div class="more-wrap">
+        <button class="more-btn" id="loadMore" type="button">Load more</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live sketch: Swiper slider, click a video to open it in a popup -->
+  <section class="live" id="live">
+    <div class="wrap">
+      <h2 class="reveal">Live sketch</h2>
+      <p class="sub reveal">Swipe through the reels and click one to watch it on Instagram.</p>
+
+      <div class="slider-wrap reveal">
+       <div class="swiper">
+        <div class="swiper-wrapper">
+
+          <!-- Each card links straight to the reel on Instagram. Change the url(...) in each .thumb span to use a different cover image -->
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/DUu2_aFCu5W/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 1 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-1-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 1<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/DgppjYioSqZ/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 2 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-2-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 2<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/DghXxVUolGf/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 3 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-3-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 3<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/DgZhHGtIB5h/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 4 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-4-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 4<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/Dev_6hSImeF/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 5 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-5-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 5<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/DcySbSXIeZb/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 6 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-1-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 6<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+          <div class="swiper-slide">
+            <a class="video-card" href="https://www.instagram.com/reel/DeZQTB2IKn9/" target="_blank" rel="noopener noreferrer" aria-label="Watch live painting reel 7 on Instagram (opens in a new tab)">
+              <span class="thumb" style="background-image:url(images/gallery/painting-2-thumb.jpg)"><span class="badge ig">Instagram</span><span class="play"></span></span>
+              <span class="vtitle">Live painting reel 7<span>Watch on Instagram</span></span>
+            </a>
+          </div>
+
+        </div>
+       </div>
+       <div class="swiper-button-prev"></div>
+       <div class="swiper-button-next"></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="follow-wrap">
+        <a class="follow-btn" href="https://www.instagram.com/rohan.bharati.99/" target="_blank" rel="noopener noreferrer">Follow Rohan Bharati</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="wrap">
+      <div class="foot reveal">
+        <div>
+          <h3>Line &amp; Layers Studio</h3>
+          <p>Original art and commissions.<br>Mumbai, India</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="mailto:rohanbharati99@gmail.com">rohanbharati99@gmail.com</a>
+          <a href="tel:+918779664605">+91 877 966 4605</a>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <a href="https://www.instagram.com/rohan.bharati.99/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.youtube.com/@rohan.bharati.99" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+      </div>
+      <p class="copy">© 2026 Line &amp; Layers Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- One popup used for both gallery images and videos -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Preview">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+      <p class="modal-title" id="modalTitle"></p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
